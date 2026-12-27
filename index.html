@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-sky="day">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Frank Feroleto | Feroleto Garden Co.</title>
-<meta name="theme-color" content="#A9B77E">
+<meta name="theme-color" content="#F6FAF1">
 <link rel="canonical" href="https://frankferoleto.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://frankferoleto.com/">
@@ -14,140 +14,139 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3CclipPath id='c'%3E%3Ccircle cx='32' cy='32' r='31'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='64' height='64' fill='%23E3E6C6'/%3E%3Cpath d='M14 0h8v46h-8zM38 0h10v50H38z' fill='%2378884E'/%3E%3Crect y='44' width='64' height='20' fill='%235A6B3A'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23D5E8C6'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23EFA21A'/%3E%3C/svg%3E">
 <meta name="description" content="Frank Feroleto designs and tends organic vegetable and flower gardens in Fairfield County, Connecticut, and grows at Wakeman Town Farm in Westport.">
 <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* A forest printed in earth colors, a sheet of handmade paper, old cedar boards, and Frank's own photos. */
+/* One signature: leaf light that follows the real sun (light.js). Everything else stays quiet: one typeface, ink on light, thin lines, Frank's photos. */
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 500; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-500-normal.woff2") format("woff2"); }
-:root { --ink: #262E1C; --moss: #4F642A; --bark: #6A4C31; --paper: #F3ECD9; --cream: #F6EFDC; --line: #CDBE9A; --edge: clamp(24px, 6vw, 88px); --gap: clamp(64px, 8.5vw, 116px); color-scheme: light; }
+:root { --ink: #12291C; --soft: #42594A; --line: rgba(18, 41, 28, 0.28); --field: rgba(255, 255, 255, 0.7); --on: #F7FBF4; --ground: #F4F8EC; --sun: #EFA21A; --edge: clamp(22px, 5vw, 80px); --gap: clamp(84px, 11vw, 168px); color-scheme: light; }
+:root[data-sky="night"] { --ink: #EAF4E7; --soft: #AFC6B6; --line: rgba(234, 244, 231, 0.3); --field: rgba(234, 244, 231, 0.07); --on: #10231B; --ground: #0D1E19; --sun: #F6D58A; color-scheme: dark; }
 * { box-sizing: border-box; min-width: 0; }
-html { background: #A9B77E; scroll-padding-top: 40px; }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body { margin: 0; color: var(--ink); font: 400 18px/1.65 "Zen Kaku Gothic New", "Hiragino Sans", "Helvetica Neue", sans-serif; }
-h1, h2, h3, p, ul { margin: 0; padding: 0; }
+html { background: var(--ground); scroll-padding-top: 40px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } body, a, h1, h2, h3 { transition: color 0.5s; } }
+body { margin: 0; color: var(--ink); font: 400 18px/1.62 "Zen Kaku Gothic New", "Hiragino Sans", "Helvetica Neue", sans-serif; overflow-x: clip; }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
-img { display: block; }
-a { color: var(--moss); text-decoration-thickness: 1px; text-underline-offset: 0.26em; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.24em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
-.in { max-width: 1160px; margin: 0 auto; }
-h2 { font-weight: 500; font-size: clamp(29px, 3.3vw, 42px); line-height: 1.2; letter-spacing: -0.01em; color: var(--bark); }
-.board { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 26px 13px; border: 0; border-radius: 0; background: #57483A url("art/boards.webp") 30% 8% / 1300px auto; color: var(--cream); font: 500 18px/1.2 "Zen Kaku Gothic New", sans-serif; text-decoration: none; cursor: pointer; clip-path: polygon(0.00% 1.15%,14.29% 0.34%,28.57% 0.91%,42.86% 0.73%,57.14% 1.93%,71.43% 0.78%,85.71% 1.58%,97.67% 0.00%,97.78% 14.29%,99.10% 28.57%,98.55% 42.86%,99.23% 57.14%,99.04% 71.43%,98.83% 85.71%,100.00% 98.10%,85.71% 97.75%,71.43% 99.30%,57.14% 99.99%,42.86% 98.92%,28.57% 99.86%,14.29% 99.93%,1.86% 100.00%,0.27% 85.71%,1.72% 71.43%,0.87% 57.14%,2.25% 42.86%,2.05% 28.57%,0.15% 14.29%); }
-.board:hover { background-color: #3F3429; background-blend-mode: multiply; text-decoration: underline; }
-.board:focus-visible { outline: 0; text-decoration: underline; text-decoration-thickness: 3px; }
+#light { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100lvh; opacity: 0; transition: opacity 1s; pointer-events: none; }
+#light.on { opacity: 1; }
+.still[data-sky="day"] body { background: linear-gradient(rgba(252, 255, 249, 0.35), rgba(252, 255, 249, 0.35)), url("art/light.webp") 60% 0 / cover fixed; }
+.in { max-width: 1280px; margin: 0 auto; padding-inline: var(--edge); }
 
-/* the forest */
-.scene { position: relative; isolation: isolate; overflow: hidden; min-height: 86vh; min-height: 86svh; padding: 0 var(--edge) 110px; background: #DFE2BF; }
-.scene img { position: absolute; z-index: -1; pointer-events: none; }
-.forest { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
-.mist { left: -20%; bottom: 10%; width: 140%; height: 44%; object-fit: cover; opacity: 0.4; -webkit-mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); }
-.nav { display: flex; flex-wrap: wrap; gap: 0 clamp(14px, 2.4vw, 32px); padding-top: 14px; }
-.nav a { color: inherit; padding: 9px 0; text-decoration: none; }
-.nav a:hover { text-decoration: underline; }
-.words { padding-top: clamp(48px, 12vh, 130px); }
-h1 { font-weight: 500; font-size: clamp(38px, 5vw, 68px); line-height: 1.12; letter-spacing: -0.015em; }
-.words p { margin-top: 18px; max-width: 23em; font-size: clamp(19px, 1.6vw, 22px); }
-.words .go { margin-top: 28px; }
+/* first screen */
+.first { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+.first > .in { width: 100%; }
+nav { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2.4vw, 34px); padding-top: 14px; }
+nav a { padding: 9px 0; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1 { font-weight: 400; font-size: clamp(58px, 11.6vw, 176px); line-height: 0.95; letter-spacing: -0.035em; margin-left: -0.04em; padding-top: clamp(56px, 13vh, 150px); }
+.what { max-width: 23em; margin-top: clamp(22px, 3vw, 40px); font-size: clamp(20px, 1.9vw, 27px); line-height: 1.45; }
+.go { margin-top: 20px; font-weight: 500; font-size: clamp(18px, 1.4vw, 20px); }
+.go a { display: inline-block; padding: 9px 0; }
 
-/* the sheet of paper */
-.sheet { position: relative; padding: clamp(44px, 6vw, 84px) var(--edge) var(--gap); background: var(--paper) url("art/paper.webp") 0 0 / 560px; }
-.torn { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: 30px; filter: drop-shadow(0 -2px 2px rgba(58, 46, 26, 0.22)); }
-.sheet section + section { margin-top: var(--gap); }
-.pair { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
-.pair.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
-.pair h2 + p { margin-top: 20px; }
-.pair p { max-width: 32em; }
-.pair p + p { margin-top: 16px; }
-.pair img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
-.a { clip-path: polygon(0.00% 0.71%,11.11% 0.74%,22.22% 0.44%,33.33% 0.24%,44.44% 0.00%,55.56% 0.60%,66.67% 0.42%,77.78% 0.68%,88.89% 0.34%,99.31% 0.00%,99.75% 11.11%,99.28% 22.22%,99.34% 33.33%,99.63% 44.44%,99.52% 55.56%,99.39% 66.67%,99.83% 77.78%,99.50% 88.89%,100.00% 99.28%,88.89% 99.76%,77.78% 99.28%,66.67% 99.38%,55.56% 99.24%,44.44% 99.70%,33.33% 99.92%,22.22% 99.28%,11.11% 99.28%,0.40% 100.00%,0.08% 88.89%,0.18% 77.78%,0.57% 66.67%,0.26% 55.56%,0.86% 44.44%,0.53% 33.33%,0.18% 22.22%,0.59% 11.11%); } .b { clip-path: polygon(0.00% 0.32%,11.11% 0.84%,22.22% 0.82%,33.33% 0.46%,44.44% 0.58%,55.56% 0.63%,66.67% 0.72%,77.78% 0.88%,88.89% 0.03%,99.67% 0.00%,99.46% 11.11%,99.73% 22.22%,99.47% 33.33%,99.92% 44.44%,99.21% 55.56%,99.53% 66.67%,99.89% 77.78%,99.40% 88.89%,100.00% 99.72%,88.89% 99.82%,77.78% 99.56%,66.67% 99.88%,55.56% 99.81%,44.44% 99.22%,33.33% 99.37%,22.22% 99.99%,11.11% 99.30%,0.02% 100.00%,0.30% 88.89%,0.81% 77.78%,0.56% 66.67%,0.28% 55.56%,0.34% 44.44%,0.35% 33.33%,0.11% 22.22%,0.90% 11.11%); } .c { clip-path: polygon(0.00% 0.05%,11.11% 0.38%,22.22% 0.67%,33.33% 0.36%,44.44% 0.88%,55.56% 0.22%,66.67% 0.88%,77.78% 0.80%,88.89% 0.60%,99.20% 0.00%,99.60% 11.11%,99.25% 22.22%,99.28% 33.33%,99.53% 44.44%,99.58% 55.56%,99.36% 66.67%,99.63% 77.78%,99.92% 88.89%,100.00% 99.33%,88.89% 99.76%,77.78% 99.56%,66.67% 99.29%,55.56% 99.85%,44.44% 99.98%,33.33% 99.89%,22.22% 99.47%,11.11% 99.68%,0.23% 100.00%,0.41% 88.89%,0.83% 77.78%,0.23% 66.67%,0.37% 55.56%,0.79% 44.44%,0.55% 33.33%,0.24% 22.22%,0.43% 11.11%); }
-.note { margin-top: 10px; max-width: 34em; }
-.nb { white-space: nowrap; }
-.work { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px clamp(24px, 3vw, 44px); margin-top: 34px; }
-.work li { border-top: 2px solid var(--bark); padding-top: 14px; }
-h3 { font-weight: 500; font-size: 20px; line-height: 1.35; }
-.work p { margin-top: 6px; font-size: 17px; line-height: 1.55; }
-.photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 18px); margin-top: 30px; }
-.photos img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.photos .two { grid-column: span 2; aspect-ratio: auto; }
+/* the sun, on a line */
+.sun { margin-top: auto; padding-top: 72px; padding-bottom: 26px; }
+.sun p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; font-variant-numeric: tabular-nums; }
+.sun .now { gap: 0 20px; justify-content: flex-start; align-items: center; min-height: 44px; }
+.sun .now b { font-weight: 500; }
+.track { position: relative; }
+#time { display: block; width: 100%; height: 44px; margin: 0; background: none; cursor: grab; -webkit-appearance: none; appearance: none; }
+#time:active { cursor: grabbing; }
+#time::-webkit-slider-runnable-track { height: 2px; background: linear-gradient(90deg, var(--line) var(--rise), var(--ink) var(--rise), var(--ink) var(--set), var(--line) var(--set)); }
+#time::-moz-range-track { height: 2px; background: linear-gradient(90deg, var(--line) var(--rise), var(--ink) var(--rise), var(--ink) var(--set), var(--line) var(--set)); }
+#time::-webkit-slider-thumb { width: 26px; height: 26px; margin-top: -12px; border: 0; border-radius: 50%; background: var(--sun); -webkit-appearance: none; appearance: none; }
+#time::-moz-range-thumb { width: 26px; height: 26px; border: 0; border-radius: 50%; background: var(--sun); }
+#time:focus-visible { outline-offset: 2px; }
+.sun .ends { display: block; position: relative; height: 26px; color: var(--soft); font-size: 16px; }
+.ends > span { position: absolute; left: clamp(62px, var(--rise), calc(100% - 62px)); transform: translateX(-50%); white-space: nowrap; }
+.ends > span + span { left: clamp(62px, var(--set), calc(100% - 62px)); }
+.plain { min-width: 44px; min-height: 44px; margin-left: auto; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.24em; cursor: pointer; }
+.plain[hidden] { display: none; }
 
-/* the cedar boards */
-.wood { padding: clamp(60px, 7.5vw, 104px) var(--edge); background: #54463A url("art/boards.webp") 50% 0 / max(100%, 1500px) auto; color: var(--cream); }
-.wood h2 { color: inherit; }
-.wood p { margin-top: 14px; max-width: 30em; }
-.wood .open { display: inline-flex; align-items: center; min-height: 52px; margin-top: 26px; padding: 12px 26px 13px; background: var(--paper) url("art/paper.webp") 40% 30% / 560px; color: var(--ink); font-weight: 500; line-height: 1.2; text-decoration: none; clip-path: polygon(0.00% 1.15%,14.29% 0.34%,28.57% 0.91%,42.86% 0.73%,57.14% 1.93%,71.43% 0.78%,85.71% 1.58%,97.67% 0.00%,97.78% 14.29%,99.10% 28.57%,98.55% 42.86%,99.23% 57.14%,99.04% 71.43%,98.83% 85.71%,100.00% 98.10%,85.71% 97.75%,71.43% 99.30%,57.14% 99.99%,42.86% 98.92%,28.57% 99.86%,14.29% 99.93%,1.86% 100.00%,0.27% 85.71%,1.72% 71.43%,0.87% 57.14%,2.25% 42.86%,2.05% 28.57%,0.15% 14.29%); }
-.wood .open:hover, .wood .open:focus-visible { text-decoration: underline; outline: 0; text-decoration-thickness: 2px; }
-
-/* writing to Frank */
-.last { padding-top: var(--gap); padding-bottom: clamp(56px, 7vw, 90px); }
-.direct { margin-top: 18px; }
-.direct a { display: inline-block; padding: 7px 0; }
-.pair.write { align-items: start; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+/* the rest */
+section { padding-top: var(--gap); }
+h2 { font-weight: 400; font-size: clamp(32px, 4.2vw, 58px); line-height: 1.08; letter-spacing: -0.022em; }
+.row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 80px); }
+.big { font-size: clamp(21px, 2vw, 28px); line-height: 1.45; }
+.row p { max-width: 34em; } .row .big { max-width: 25em; }
+p + p { margin-top: 0.8em; }
+.work li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 4px 28px; padding: 18px 0; border-top: 1px solid var(--line); }
+.work li:last-child { border-bottom: 1px solid var(--line); }
+h3 { font-weight: 500; font-size: 20px; line-height: 1.45; }
+.quiet { color: var(--soft); }
+.photos { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(20px, 2.4vw, 34px) clamp(8px, 1vw, 16px); }
+.photos figure { grid-column: span 4; }
+.photos img { aspect-ratio: 4 / 5; object-fit: cover; }
+.photos .wide { grid-column: span 8; } .photos .wide img { aspect-ratio: auto; height: 100%; }
+.photos .wide { display: flex; flex-direction: column; } .photos .wide img { flex: 1; }
+figcaption { padding-top: 8px; font-size: 16px; line-height: 1.4; color: var(--soft); }
+#year { display: block; width: 100%; margin-top: clamp(26px, 4vw, 52px); overflow: visible; }
+#year text { fill: var(--soft); font-size: 15px; font-variant-numeric: tabular-nums; } #year .day { fill: var(--ink); font-weight: 500; font-size: 17px; }
+#year .curve { fill: none; stroke: var(--ink); stroke-width: 2; } #year .ten { stroke: var(--ink); stroke-dasharray: 2 6; } #year .area { fill: var(--sun); fill-opacity: 0.16; } #year circle { fill: var(--sun); stroke: var(--ink); stroke-width: 2; }
+.farm { align-items: center; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } .farm img { aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 45%; }
+.farm h2 + p, .cat h2 + p { margin-top: 22px; }
+.cat { align-items: end; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1vw, 16px); } .three img { aspect-ratio: 1; object-fit: cover; }
 form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; }
-label { display: block; font-weight: 500; }
-label span { font-weight: 400; color: #655A45; }
-.wide { grid-column: 1 / -1; }
-input, textarea { display: block; width: 100%; min-height: 50px; margin-top: 5px; padding: 10px 13px; border: 1.5px solid #8D7B5B; border-radius: 0; background: rgba(255, 253, 246, 0.75); color: inherit; font: 400 18px/1.5 "Zen Kaku Gothic New", sans-serif; -webkit-appearance: none; appearance: none; }
+label { display: block; }
+.full { grid-column: 1 / -1; }
+input:not([type="range"]), textarea { display: block; width: 100%; min-height: 50px; margin-top: 5px; padding: 10px 13px; border: 1px solid var(--soft); border-radius: 0; background: var(--field); color: inherit; font: inherit; -webkit-appearance: none; appearance: none; }
 textarea { min-height: 140px; resize: vertical; }
-input:focus-visible, textarea:focus-visible { outline: 2px solid var(--moss); outline-offset: 0; border-color: var(--moss); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
-footer { padding: 26px var(--edge) 30px; background: #54463A url("art/boards.webp") 50% 100% / max(100%, 1500px) auto; color: var(--cream); font-size: 17px; }
+.send button { min-height: 52px; padding: 12px 28px; border: 0; border-radius: 0; background: var(--ink); color: var(--on); font: 500 18px/1.2 "Zen Kaku Gothic New", sans-serif; cursor: pointer; }
+.send button:hover { text-decoration: underline; text-underline-offset: 0.24em; }
+.send p { margin: 0; }
+.direct { margin-top: 18px; } .direct a { display: inline-block; padding: 7px 0; }
+footer { padding: var(--gap) 0 30px; color: var(--soft); font-size: 16px; }
 
-@media (max-width: 900px) { .work { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 720px) {
-  .scene { min-height: 80vh; min-height: 80svh; }
-  .mist { left: -70%; width: 240%; }
-  .nav { gap: 0 16px; font-size: 17px; }
-  .words { padding-top: 9vh; }
-  .pair, .pair.flip, .pair.write { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .pair.flip img { order: 2; }
-  .pair img { aspect-ratio: 1 / 1; }
-  .work { grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 28px; }
-  .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: calc(var(--edge) * -1 + 10px); }
-  .photos .two { aspect-ratio: 4 / 3; }
+@media (max-width: 760px) {
+  nav { gap: 0 16px; font-size: 17px; }
+  h1 { font-size: 21vw; padding-top: 10vh; }
+  .sun { padding-top: 48px; padding-bottom: 14px; }
+  .row, .farm { grid-template-columns: minmax(0, 1fr); }
+  .work li { grid-template-columns: minmax(0, 1fr); }
+  .photos figure { grid-column: span 6; } .photos .wide { grid-column: 1 / -1; margin: 0 calc(var(--edge) * -1); } .photos .wide img { aspect-ratio: 4 / 3; } .photos .wide figcaption { padding-inline: var(--edge); }
   form { grid-template-columns: minmax(0, 1fr); }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .mist { animation: drift 110s ease-in-out infinite alternate; }
-  @keyframes drift { from { transform: translateX(-5%); } to { transform: translateX(5%); } }
-}
+@media (max-height: 520px) and (min-width: 560px) { h1 { font-size: 84px; padding-top: 20px; } .sun { padding-top: 24px; } }
 </style>
 </head>
 <body>
-<header class="scene" id="top">
-<picture>
-<source media="(max-aspect-ratio: 4/5)" srcset="art/forest-phone.webp">
-<img class="forest" src="art/forest.webp" alt="" width="2200" height="1375">
-</picture>
-<img class="mist" src="art/mist.webp" alt="" width="1800" height="900">
+<canvas id="light" aria-hidden="true"></canvas>
+
+<header class="first" id="top">
 <div class="in">
-<nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#photos">Photos</a><a href="#catalog">Catalog</a><a href="#contact">Contact</a></nav>
-<div class="words">
+<nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#photos">Photos</a><a href="#catalog">Catalog</a><a href="#contact">Contact</a></nav>
 <h1>Frank Feroleto</h1>
-<p>I design and tend organic vegetable and flower gardens in Fairfield County, Connecticut.</p>
-<p class="go"><a class="board" href="catalog/index.html">2027 garden catalog</a></p>
+<p class="what">I design and tend organic vegetable and flower gardens in Fairfield County, Connecticut.</p>
+<p class="go"><a href="catalog/index.html">2027 garden catalog</a></p>
 </div>
+<div class="sun in">
+<p class="now"><b>Westport, <span id="clock"></span></b><span id="height"></span><button class="plain" type="button" id="back" aria-label="Back to now" hidden>Now</button></p>
+<div class="track" id="line"><input id="time" type="range" min="0" max="1439" step="1" value="720" aria-label="Time of day. Moves the sun on this page.">
+<p class="ends"><span>Sunrise <span id="rise"></span></span><span>Sunset <span id="set"></span></span></p></div>
 </div>
 </header>
 
 <main>
-<div class="sheet">
-<svg class="torn" viewBox="0 0 1600 34" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#F3ECD9" d="M0 34L0 18.8L5 15.8L10 10.8L15 12.7L20 12.1L25 10.7L30 14.2L35 13.1L40 15.2L45 10.7L50 8.5L55 5.6L60 2.5L65 3.6L70 7.3L75 10.5L80 8.7L85 5.2L90 3.6L95 6.5L100 6.3L105 7.4L110 5.8L115 11.3L120 9.7L125 5.9L130 7.7L135 7.4L140 4.0L145 9.1L150 11.6L155 13.9L160 13.5L165 14.1L170 16.1L175 20.8L180 23.1L185 16.7L190 13.6L195 16.7L200 12.3L205 14.2L210 16.6L215 15.4L220 14.3L225 11.5L230 10.0L235 12.4L240 12.4L245 14.0L250 10.2L255 7.4L260 9.3L265 14.6L270 13.1L275 9.6L280 10.6L285 10.3L290 13.2L295 11.1L300 14.8L305 14.1L310 11.1L315 11.0L320 14.9L325 15.7L330 15.3L335 15.3L340 17.2L345 16.0L350 15.6L355 13.9L360 14.7L365 14.9L370 19.5L375 15.3L380 18.6L385 19.7L390 18.5L395 18.8L400 12.1L405 13.8L410 15.2L415 10.6L420 12.7L425 16.1L430 14.3L435 13.1L440 15.1L445 15.6L450 18.4L455 17.4L460 15.8L465 14.7L470 16.0L475 18.6L480 17.6L485 18.6L490 17.9L495 16.7L500 17.6L505 19.7L510 18.9L515 16.7L520 15.0L525 16.9L530 17.9L535 19.6L540 21.3L545 20.3L550 18.5L555 17.6L560 17.7L565 18.5L570 17.8L575 16.0L580 16.4L585 17.2L590 18.0L595 21.3L600 24.2L605 20.7L610 18.6L615 22.5L620 20.7L625 21.8L630 18.7L635 23.7L640 22.6L645 21.7L650 23.3L655 25.9L660 27.4L665 25.8L670 23.2L675 25.4L680 23.2L685 23.1L690 22.9L695 20.8L700 26.6L705 26.9L710 25.3L715 24.2L720 21.0L725 24.4L730 22.8L735 23.2L740 23.5L745 25.3L750 26.4L755 23.9L760 22.1L765 25.5L770 22.6L775 26.3L780 24.7L785 25.4L790 27.2L795 30.0L800 30.0L805 26.9L810 27.2L815 28.4L820 24.5L825 22.6L830 22.4L835 21.5L840 22.3L845 23.5L850 24.0L855 28.2L860 23.3L865 25.1L870 29.9L875 28.9L880 28.6L885 29.0L890 30.0L895 27.8L900 26.5L905 23.5L910 24.2L915 22.2L920 21.0L925 19.8L930 19.6L935 18.3L940 19.3L945 15.2L950 16.5L955 19.1L960 16.0L965 17.5L970 17.2L975 17.3L980 17.2L985 14.7L990 17.1L995 18.7L1000 18.8L1005 22.4L1010 20.3L1015 18.8L1020 20.7L1025 18.2L1030 15.1L1035 12.5L1040 15.7L1045 18.4L1050 20.9L1055 19.9L1060 17.7L1065 17.4L1070 16.1L1075 14.4L1080 11.4L1085 13.2L1090 16.6L1095 17.4L1100 17.0L1105 12.7L1110 11.8L1115 15.9L1120 15.5L1125 16.7L1130 15.9L1135 15.2L1140 15.1L1145 12.1L1150 14.8L1155 11.7L1160 13.8L1165 13.8L1170 14.3L1175 15.6L1180 14.0L1185 14.5L1190 12.1L1195 11.1L1200 12.5L1205 10.5L1210 13.9L1215 14.4L1220 15.9L1225 17.6L1230 16.6L1235 16.4L1240 15.9L1245 10.2L1250 12.8L1255 13.6L1260 16.7L1265 14.1L1270 17.6L1275 14.0L1280 11.6L1285 15.9L1290 13.9L1295 13.2L1300 13.2L1305 11.8L1310 12.9L1315 15.1L1320 16.2L1325 16.5L1330 15.7L1335 14.9L1340 14.4L1345 15.3L1350 14.9L1355 12.6L1360 12.8L1365 15.7L1370 15.4L1375 15.8L1380 13.2L1385 14.0L1390 13.1L1395 13.5L1400 10.9L1405 15.9L1410 14.9L1415 14.8L1420 12.0L1425 13.4L1430 15.5L1435 11.2L1440 14.1L1445 16.3L1450 15.8L1455 19.8L1460 17.5L1465 19.3L1470 17.7L1475 17.3L1480 20.0L1485 18.3L1490 20.0L1495 17.2L1500 19.0L1505 19.9L1510 18.6L1515 15.8L1520 17.6L1525 15.4L1530 17.8L1535 16.8L1540 20.0L1545 19.8L1550 19.5L1555 20.4L1560 23.0L1565 19.7L1570 21.3L1575 24.8L1580 21.4L1585 23.5L1590 20.0L1595 18.7L1600 18.0L1600 34Z"/></svg>
-
-<section class="in pair" id="about">
-<div>
+<section class="in row" id="about">
 <h2>About</h2>
-<p>I'm an organic grower. I split my time between Wakeman Town Farm in Westport and the private gardens I look after as Feroleto Garden Co.</p>
-<p>I care about healthy soil, sustainable growing, and making beautiful things grow.</p>
+<div>
+<p class="big">I'm an organic grower. I split my time between Wakeman Town Farm in Westport and the private gardens I look after as Feroleto Garden Co.</p>
 </div>
-<img class="a" src="photos/beets-in-hand.webp" srcset="photos/beets-in-hand-800.webp 800w, photos/beets-in-hand.webp 1050w" sizes="(max-width: 720px) 90vw, 480px" alt="A hand holding three just-pulled beets over a garden bed" width="1050" height="1400" loading="lazy" decoding="async">
 </section>
 
-<section class="in" id="work">
+<section class="in row" id="work">
+<div>
 <h2>Garden work</h2>
-<p class="note">Everything I use is organic and <span class="nb">OMRI-listed</span>.</p>
+<p class="quiet" style="margin-top:14px">Everything I use is organic and OMRI&#8209;listed.</p>
+</div>
 <ul class="work">
 <li><h3>Regular care</h3><p>Planting, weeding, feeding, staking and harvest, spring through fall.</p></li>
 <li><h3>Bed building</h3><p>Beds made for your property, filled with organic soil and ready to plant.</p></li>
@@ -156,8 +155,29 @@ footer { padding: 26px var(--edge) 30px; background: #54463A url("art/boards.web
 </ul>
 </section>
 
-<section class="in pair flip" id="wakeman">
-<img class="b" src="photos/wakeman-market-garden.webp" srcset="photos/wakeman-market-garden-800.webp 800w, photos/wakeman-market-garden.webp 901w" sizes="(max-width: 720px) 90vw, 480px" alt="Rows of vegetables at Wakeman Town Farm with a white farmhouse behind" width="901" height="1600" loading="lazy" decoding="async">
+<section class="in" id="photos" aria-label="Photos">
+<div class="photos">
+<figure class="wide"><img src="photos/radishes-beets.webp" srcset="photos/radishes-beets-800.webp 800w, photos/radishes-beets.webp 1400w" sizes="(max-width: 760px) 100vw, 800px" alt="Six radishes and beets lined up on gravel, each a different color" width="1400" height="1050" loading="lazy" decoding="async"><figcaption>Radishes and beets</figcaption></figure>
+<figure><img src="photos/beet-slices.webp" srcset="photos/beet-slices-800.webp 800w, photos/beet-slices.webp 1050w" sizes="(max-width: 760px) 48vw, 400px" alt="Sliced beets showing pink, white and gold rings" width="1050" height="1400" loading="lazy" decoding="async"><figcaption>Chioggia and golden beets</figcaption></figure>
+<figure><img src="photos/bok-choy.webp" srcset="photos/bok-choy-800.webp 800w, photos/bok-choy.webp 1050w" sizes="(max-width: 760px) 48vw, 400px" alt="Bok choy seen from above, packed leaf to leaf" width="1050" height="1400" loading="lazy" decoding="async"><figcaption>Bok choy</figcaption></figure>
+<figure><img src="photos/ball-dahlias.webp" alt="Ball dahlias in peach and wine" width="788" height="1400" loading="lazy" decoding="async"><figcaption>Ball dahlias</figcaption></figure>
+<figure><img src="photos/cauliflower.webp" srcset="photos/cauliflower-800.webp 800w, photos/cauliflower.webp 1050w" sizes="(max-width: 760px) 48vw, 400px" alt="A head of cauliflower in its leaves" width="1050" height="1400" loading="lazy" decoding="async"><figcaption>Cauliflower</figcaption></figure>
+</div>
+</section>
+
+<section class="in" id="daylight">
+<div class="row">
+<h2>Daylight</h2>
+<div>
+<p class="big"><span id="length"></span> in Westport today.</p>
+<p id="turn"></p>
+</div>
+</div>
+<svg id="year" role="img" aria-label="Daylight in Westport through the year"></svg>
+</section>
+
+<section class="in row farm" id="wakeman">
+<img src="photos/wakeman-market-garden.webp" srcset="photos/wakeman-market-garden-800.webp 800w, photos/wakeman-market-garden.webp 901w" sizes="(max-width: 760px) 90vw, 700px" alt="Rows of squash, chard and beans at Wakeman Town Farm" width="901" height="1600" loading="lazy" decoding="async">
 <div>
 <h2>Wakeman Town Farm</h2>
 <p>A nonprofit educational homestead in Westport. I grow vegetables and cut flowers there, supply the farmstand, and work with the volunteers and interns who come to learn.</p>
@@ -165,32 +185,19 @@ footer { padding: 26px var(--edge) 30px; background: #54463A url("art/boards.web
 </div>
 </section>
 
-<section class="in" id="photos">
-<h2>From the garden</h2>
-<div class="photos">
-<img class="two a" src="photos/squash-arbor.webp" srcset="photos/squash-arbor-800.webp 800w, photos/squash-arbor.webp 1400w" sizes="(max-width: 720px) 95vw, 580px" alt="A pale green winter squash hanging from a weathered wooden arbor" width="1400" height="1050" loading="lazy" decoding="async">
-<img class="b" src="photos/tomato-harvest.webp" srcset="photos/tomato-harvest-800.webp 800w, photos/tomato-harvest.webp 1050w" sizes="(max-width: 720px) 48vw, 280px" alt="A crate of heirloom tomatoes" width="1050" height="1400" loading="lazy" decoding="async">
-<img class="c" src="photos/zinnia-field.webp" srcset="photos/zinnia-field-800.webp 800w, photos/zinnia-field.webp 1350w" sizes="(max-width: 720px) 48vw, 280px" alt="Zinnias in orange, pink and coral" width="1350" height="1800" loading="lazy" decoding="async">
-<img class="c" src="photos/asparagus.webp" srcset="photos/asparagus-800.webp 800w, photos/asparagus.webp 1050w" sizes="(max-width: 720px) 48vw, 280px" alt="Asparagus coming up through straw" width="1050" height="1400" loading="lazy" decoding="async">
-<img class="a" src="photos/farmstand-dahlias.webp" alt="Buckets of fresh-cut dahlias" width="788" height="1400" loading="lazy" decoding="async">
-<img class="two b" src="photos/radishes-beets.webp" srcset="photos/radishes-beets-800.webp 800w, photos/radishes-beets.webp 1400w" sizes="(max-width: 720px) 95vw, 580px" alt="Six radishes and beets lined up on gravel" width="1400" height="1050" loading="lazy" decoding="async">
-</div>
-</section>
-</div>
-
-<section class="wood" id="catalog">
-<div class="in">
+<section class="in row cat" id="catalog">
+<div>
 <h2>2027 garden catalog</h2>
 <p>The vegetables, herbs, fruit and flowers I'm growing for the coming season. Choose what you'd like, and I'll plan your beds around it.</p>
-<a class="open" href="catalog/index.html">Browse the catalog</a>
+<p class="go"><a href="catalog/index.html">Browse the catalog</a></p>
 </div>
+<div class="three"><img src="catalog/img/005.webp" alt="Speckled Roman tomatoes" loading="lazy" decoding="async"><img src="catalog/img/055.webp" alt="Bright Lights chard" loading="lazy" decoding="async"><img src="catalog/img/132.webp" alt="Café au Lait dahlia" loading="lazy" decoding="async"></div>
 </section>
 
-<div class="sheet last">
-<section class="in pair write" id="contact">
+<section class="in row" id="contact">
 <div>
 <h2>Contact</h2>
-<p>Tell me a little about your garden and what you'd like to grow.</p>
+<p style="margin-top:22px">Tell me a little about your garden and what you'd like to grow.</p>
 <ul class="direct">
 <li><a href="mailto:feroletofrank@gmail.com">feroletofrank@gmail.com</a></li>
 <li><a href="https://www.instagram.com/frank.fero8/">Instagram</a></li>
@@ -201,17 +208,17 @@ footer { padding: 26px var(--edge) 30px; background: #54463A url("art/boards.web
 <p class="hp"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <label for="cf-name">Name<input id="cf-name" name="name" type="text" autocomplete="name" required></label>
 <label for="cf-email">Email<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
-<label for="cf-phone">Phone <span>(optional)</span><input id="cf-phone" name="phone" type="tel" autocomplete="tel"></label>
+<label for="cf-phone">Phone (optional)<input id="cf-phone" name="phone" type="tel" autocomplete="tel"></label>
 <label for="cf-town">Town<input id="cf-town" name="town" type="text" autocomplete="address-level2"></label>
-<label class="wide" for="cf-msg">About your garden<textarea id="cf-msg" name="message" required></textarea></label>
-<div class="send wide"><button class="board" type="submit">Send message</button><p id="cf-status" aria-live="polite"></p></div>
+<label class="full" for="cf-msg">About your garden<textarea id="cf-msg" name="message" required></textarea></label>
+<div class="send full"><button type="submit">Send message</button><p id="cf-status" aria-live="polite"></p></div>
 </form>
 </section>
-</div>
 </main>
 
 <footer><div class="in">Feroleto Garden Co., Fairfield County, Connecticut</div></footer>
 
+<script src="light.js"></script>
 <script>
 {
   /* contact form: posts to Netlify Forms on the live site */
