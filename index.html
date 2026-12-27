@@ -18,10 +18,10 @@
 <meta name="description" content="Frank Feroleto designs and tends organic vegetable and flower gardens in Fairfield County, Connecticut, and grows at Wakeman Town Farm in Westport.">
 <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Sky, mist, one tree, a field. Frank's name sits in the sky; the ways to reach him sit on the ground. */
+/* Sky, clouds, one oak on a rise. Frank's name sits in the sky; the ways to reach him sit on the ground. */
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 500; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-500-normal.woff2") format("woff2"); }
-:root { --ink: #0B3552; --edge: clamp(24px, 7.5vw, 120px); --ground: 27%; color-scheme: light; }
+:root { --ink: #0B3552; --edge: clamp(24px, 7.5vw, 120px); --ground: 28%; color-scheme: light; }
 * { box-sizing: border-box; }
 html { background: #56B4F2; }
 body { margin: 0; color: var(--ink); font: 400 18px/1.65 "Zen Kaku Gothic New", "Hiragino Sans", "Helvetica Neue", sans-serif; }
@@ -35,9 +35,8 @@ a:hover { text-decoration-thickness: 2px; }
 .scene > img { position: absolute; z-index: -1; pointer-events: none; }
 .cloud { left: -15%; width: 130%; height: 66%; top: -6%; object-fit: cover; opacity: 0.85; -webkit-mask-image: linear-gradient(transparent, #000 26%, #000 50%, transparent); mask-image: linear-gradient(transparent, #000 26%, #000 50%, transparent); }
 .cloud.b { top: 12%; height: 60%; opacity: 0.6; }
-.scene::after { content: ""; position: absolute; z-index: -1; left: 0; right: 0; bottom: calc(var(--ground) - 7%); height: 15%; background: linear-gradient(rgba(248,253,253,0), rgba(248,253,253,0.92) 48%, rgba(240,251,244,0)); }
-.field { left: 0; bottom: 0; width: 100%; height: calc(var(--ground) + 3%); object-fit: fill; }
-.tree { right: 13%; bottom: calc(var(--ground) - 1.4%); height: 30%; width: auto; }
+.field { left: 0; bottom: 0; width: 100%; height: var(--ground); object-fit: fill; }
+.tree { left: 75.7%; bottom: calc(var(--ground) * 0.95); height: 33%; width: auto; transform: translateX(-50%); }
 
 .words { padding-top: clamp(64px, 17vh, 190px); }
 h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; letter-spacing: -0.015em; }
@@ -47,10 +46,12 @@ h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; l
 .go a { display: inline-block; padding: 8px 0; }
 .reach { list-style: none; display: flex; flex-wrap: wrap; gap: 0 32px; margin-top: auto; padding: 200px 0 26px; }
 .reach a { display: inline-block; padding: 9px 0; }
+.reach a + a { margin-left: 14px; }
 
 @media (max-width: 700px) {
-  :root { --ground: 21%; }
-  .tree { right: 9%; height: 23%; }
+  :root { --ground: 24%; }
+  .field { left: -30%; width: 130%; }
+  .tree { left: 68.4%; height: 21.5%; }
   .words { padding-top: 11vh; }
   .cloud { left: -60%; width: 220%; }
   .reach { padding: 270px 0 18px; }
@@ -67,8 +68,8 @@ h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; l
 <main class="scene">
 <img class="cloud" src="art/clouds-1.webp" alt="" width="1800" height="900">
 <img class="cloud b" src="art/clouds-2.webp" alt="" width="1800" height="900">
-<img class="tree" src="art/tree.webp" alt="">
-<img class="field" src="art/field.webp" alt="" width="2000" height="700">
+<img class="field" src="art/field.webp" alt="" width="2000" height="760">
+<img class="tree" src="art/tree.webp" alt="" width="760" height="652">
 
 <div class="words">
 <h1>Frank Feroleto</h1>
@@ -78,7 +79,7 @@ h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; l
 
 <ul class="reach">
 <li><a href="mailto:feroletofrank@gmail.com">feroletofrank@gmail.com</a></li>
-<li><a href="https://www.instagram.com/frankvf">Instagram</a></li>
+<li>Instagram <a href="https://www.instagram.com/frank.fero8/">@frank.fero8</a> <a href="https://www.instagram.com/frankvf/">@frankvf</a></li>
 </ul>
 </main>
 </body>
