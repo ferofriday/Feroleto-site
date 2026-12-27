@@ -18,7 +18,7 @@
 <meta name="description" content="Frank Feroleto designs and tends organic vegetable and flower gardens in Fairfield County, Connecticut, and grows at Wakeman Town Farm in Westport.">
 <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Sky, clouds, one oak on a rise. Frank's name sits in the sky; the ways to reach him sit on the ground. */
+/* Sky, clouds, one row of crops on a rise. Frank's name sits in the sky; the ways to reach him sit on the ground. */
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 500; font-display: swap; src: url("fonts/zen-kaku-gothic-new-latin-500-normal.woff2") format("woff2"); }
 :root { --ink: #0B3552; --edge: clamp(24px, 7.5vw, 120px); --ground: 28%; color-scheme: light; }
@@ -36,7 +36,7 @@ a:hover { text-decoration-thickness: 2px; }
 .cloud { left: -15%; width: 130%; height: 66%; top: -6%; object-fit: cover; opacity: 0.85; -webkit-mask-image: linear-gradient(transparent, #000 26%, #000 50%, transparent); mask-image: linear-gradient(transparent, #000 26%, #000 50%, transparent); }
 .cloud.b { top: 12%; height: 60%; opacity: 0.6; }
 .field { left: 0; bottom: 0; width: 100%; height: var(--ground); object-fit: fill; }
-.tree { left: 75.7%; bottom: calc(var(--ground) * 0.95); height: 33%; width: auto; transform: translateX(-50%); }
+.crops { right: var(--edge); bottom: calc(var(--ground) * 0.955); width: min(44%, 78vh); height: auto; }
 
 .words { padding-top: clamp(64px, 17vh, 190px); }
 h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; letter-spacing: -0.015em; }
@@ -49,8 +49,8 @@ h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; l
 
 @media (max-width: 700px) {
   :root { --ground: 24%; }
-  .field { left: -30%; width: 130%; }
-  .tree { left: 68.4%; height: 21.5%; }
+  .field { left: -40%; width: 140%; }
+  .crops { right: 18px; width: min(calc(100% - 42px), 46vh); }
   .words { padding-top: 11vh; }
   .cloud { left: -60%; width: 220%; }
   .reach { padding: 270px 0 18px; }
@@ -68,7 +68,7 @@ h1 { font-weight: 500; font-size: clamp(36px, 4.4vw, 60px); line-height: 1.15; l
 <img class="cloud" src="art/clouds-1.webp" alt="" width="1800" height="900">
 <img class="cloud b" src="art/clouds-2.webp" alt="" width="1800" height="900">
 <img class="field" src="art/field.webp" alt="" width="2000" height="760">
-<img class="tree" src="art/tree.webp" alt="" width="760" height="652">
+<img class="crops" src="art/crops.webp" alt="A row of lettuce, carrots, rainbow chard, tomatoes and sweet corn" width="1400" height="509">
 
 <div class="words">
 <h1>Frank Feroleto</h1>
