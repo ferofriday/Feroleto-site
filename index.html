@@ -88,7 +88,7 @@ input:focus-visible, textarea:focus-visible { outline-offset: 0; border-color: v
 .close b { font-weight: 600; }
 
 /* a photo, enlarged */
-dialog { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0E1624; color: #fff; }
+dialog { width: 100%; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0E1624; color: #fff; }
 dialog[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
 dialog img { width: 100%; height: 100%; padding: 64px clamp(0px, 5vw, 76px) 0; object-fit: contain; }
 dialog div { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 76px; }
@@ -115,6 +115,8 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
   form { grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
   .close { height: 108vw; min-height: 0; }
   dialog img { padding-top: 58px; }
+  dialog div { grid-template-columns: 1fr 1fr; padding-top: 12px; }
+  dialog p { grid-column: 1 / -1; grid-row: 1; }
 }
 </style>
 </head>
@@ -217,7 +219,7 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
 <dialog id="viewer" aria-label="Photo">
 <img alt="">
 <div><button type="button" data-go="-1">Previous</button><p></p><button type="button" data-go="1">Next</button></div>
-<button class="shut" type="button" autofocus>Close</button>
+<button class="shut" type="button">Close</button>
 </dialog>
 
 <script>
@@ -229,7 +231,7 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
     at = (i + photos.length) % photos.length;
     picture.src = photos[at].dataset.large; picture.alt = words.textContent = photos[at].querySelector("img").alt;
   };
-  photos.forEach((b, i) => b.addEventListener("click", () => { show(i); viewer.showModal(); }));
+  photos.forEach((b, i) => b.addEventListener("click", () => { show(i); viewer.showModal(); viewer.querySelector(".shut").focus(); }));
   viewer.addEventListener("click", ev => { const go = ev.target.dataset.go; if (go) show(at + Number(go)); else if (ev.target !== picture) viewer.close(); });
   viewer.addEventListener("keydown", ev => { if (ev.key === "ArrowLeft") show(at - 1); if (ev.key === "ArrowRight") show(at + 1); });
   let x = null;
