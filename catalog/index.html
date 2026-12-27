@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feroleto 2027 Garden Catalog</title>
-<meta name="theme-color" content="#56B4F2">
+<meta name="theme-color" content="#CDEDB9">
 <link rel="preload" href="../fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Same typeface as the landing page. It has no italic, so emphasis stays upright instead of being slanted by the browser. */
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 400; font-display: swap; src: url("../fonts/zen-kaku-gothic-new-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Zen Kaku Gothic New"; font-weight: 500 700; font-display: swap; src: url("../fonts/zen-kaku-gothic-new-latin-500-normal.woff2") format("woff2"); }
 :root {
-  /* The landing page's colors: sky, white, field green, and a deep sky-blue ink. Green marks anything picked. */
-  --sky: #8FD0F9;
-  --mist: #F1F9FE;
+  /* The landing page's colors: pale forest green, white, and a deep green ink. Leaf green marks anything picked. */
+  --sky: #CDEDB9;
+  --mist: #F4FAF0;
   --paper: #FFFFFF;
-  --ink: #0B3552;
-  --leaf: #12733F;
-  --slate: #3F657E;
-  --line: #BFDCEC;
+  --ink: #143F2B;
+  --leaf: #2B7A3B;
+  --slate: #4C6B56;
+  --line: #CBE2C0;
   --display: "Zen Kaku Gothic New", "Hiragino Sans", "Helvetica Neue", sans-serif;
   --body: "Zen Kaku Gothic New", "Hiragino Sans", "Helvetica Neue", sans-serif;
   color-scheme: light;
@@ -35,7 +35,7 @@ button { font-family: inherit; color: inherit; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- hero ---------- */
-.hero { background: url("../art/clouds-1.webp") 50% 40% / max(100%, 1100px) auto no-repeat, linear-gradient(#56B4F2, #9AD6FA 45%, #DDF1FC 82%, var(--mist)); }
+.hero { background: linear-gradient(transparent 62%, var(--mist)), url("../art/forest.webp") 50% 0 / cover no-repeat #E6F5DC; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 56px; }
 .hero .co { margin: 0; font-weight: 500; font-family: var(--display); font-size: 22px; letter-spacing: 0.01em; }
 .sprig line { stroke: var(--ink); stroke-width: 1.25; }
@@ -68,7 +68,7 @@ button { font-family: inherit; color: inherit; }
 @media (max-width: 560px) { .steps { grid-template-columns: 1fr; gap: 10px; } .steps li { display: flex; gap: 12px; align-items: baseline; } .steps b { margin: 0; } }
 
 /* ---------- toolbar ---------- */
-.bar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 6px 18px -14px rgba(11, 53, 82, 0.6); }
+.bar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 6px 18px -14px rgba(20, 63, 43, 0.6); }
 .bar .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px; align-items: center; padding-top: 12px; padding-bottom: 12px; }
 .tabs { display: flex; gap: 6px; }
 .tab { min-height: 42px; padding: 8px 14px; border: 1.5px solid var(--ink); background: transparent; cursor: pointer; font-size: 15.5px; white-space: nowrap; }
@@ -108,7 +108,7 @@ button { font-family: inherit; color: inherit; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
 .card { position: relative; display: flex; flex-direction: column; background: var(--paper); border: 1.5px solid var(--line); transition: box-shadow 0.15s ease, border-color 0.15s ease; }
 .card[hidden] { display: none; }
-.card:hover { box-shadow: 0 10px 24px -16px rgba(11, 53, 82, 0.7); }
+.card:hover { box-shadow: 0 10px 24px -16px rgba(20, 63, 43, 0.7); }
 .card.on { border-color: var(--leaf); box-shadow: 0 0 0 2px var(--leaf); }
 .ph { position: relative; aspect-ratio: 4 / 3; background: #fff; border-bottom: 1.5px solid var(--line); overflow: hidden; cursor: pointer; }
 .card.on .ph { border-bottom-color: var(--leaf); }
@@ -140,7 +140,7 @@ button { font-family: inherit; color: inherit; }
 .nores[hidden] { display: none; }
 
 /* ---------- footer ---------- */
-.foot { margin-top: 72px; background: linear-gradient(#A8E29C, #70D07A 40%, #44BC66); color: var(--ink); }
+.foot { margin-top: 72px; background: linear-gradient(#DDF1D0, #B4DE9F); color: var(--ink); }
 .foot .wrap { padding-top: 40px; padding-bottom: 40px; display: grid; gap: 18px; }
 .foot .co { margin: 0; font-weight: 500; font-family: var(--display); font-size: 26px; color: var(--ink); }
 .foot a { color: inherit; }
@@ -151,12 +151,12 @@ button { font-family: inherit; color: inherit; }
 .credits p { margin: 8px 0 0; }
 
 /* ---------- list drawer ---------- */
-.scrim { position: fixed; inset: 0; background: rgba(11, 53, 82, 0.45); z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
+.scrim { position: fixed; inset: 0; background: rgba(20, 63, 43, 0.45); z-index: 40; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
 .drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(460px, 100%); z-index: 50; background: var(--mist); border-left: 1px solid var(--line); display: flex; flex-direction: column; transform: translateX(105%); transition: transform 0.25s ease; visibility: hidden; }
 body.open .scrim { opacity: 1; pointer-events: auto; }
 body.open .drawer { transform: none; visibility: visible; }
 body.open { overflow: hidden; }
-.d-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 22px 16px; background: linear-gradient(#7CC6F7, #CBE9FB); border-bottom: 1px solid var(--line); }
+.d-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 22px 16px; background: linear-gradient(#CDEDB9, #E8F6DF); border-bottom: 1px solid var(--line); }
 .d-head h2 { margin: 0; font-family: var(--display); font-weight: 500; font-size: 28px; line-height: 1.05; color: var(--ink); }
 .d-head p { margin: 4px 0 0; font-style: italic; font-size: 15px; }
 .close { flex: none; width: 46px; height: 46px; border: 1.5px solid var(--ink); background: var(--paper); cursor: pointer; display: grid; place-items: center; }
