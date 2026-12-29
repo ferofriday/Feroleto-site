@@ -53,9 +53,8 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .in { padding-inline: max(var(--edge), calc((100% - 760px) / 2)); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: var(--gap); }
 .row > img { order: -1; width: calc(100% + var(--edge) * 2); max-width: none; margin: 0 calc(var(--edge) * -1) 12px; aspect-ratio: 5 / 4; object-fit: cover; }
-.lead { text-wrap: pretty; font-size: clamp(19px, 1.75vw, 24px); line-height: 1.45; letter-spacing: -0.006em; }
-.lead + .pill { margin-top: 24px; }
-.row p { max-width: 38em; } .row .lead { max-width: 29em; }
+.row p + .pill { margin-top: 24px; }
+.row p { max-width: 38em; text-wrap: pretty; }
 .words h2 + p { margin-top: 14px; }
 .words p + p { margin-top: 16px; }
 .list { margin-top: 26px; }
@@ -67,7 +66,6 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .wall img { aspect-ratio: 1; object-fit: cover; }
 .band { background: var(--sky); padding-block: clamp(56px, 7vw, 104px); }
 .band .row { padding-top: 0; }
-.band .pill { margin-top: 28px; }
 .last { padding-bottom: var(--gap); }
 .reach { margin-top: 18px; }
 .reach a { display: inline-block; padding: 7px 0; }
@@ -126,7 +124,7 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
 </picture>
 <div>
 <h1>Frank Feroleto</h1>
-<p>Organic gardens in Fairfield County, Connecticut</p>
+<p>Kitchen and cutting gardens in Fairfield County, Connecticut</p>
 </div>
 <nav aria-label="Main"><a href="#about">About</a><a href="#gardens">Gardens</a><a href="#farm">Farm</a><a href="#catalog">Catalog</a><a href="#contact">Contact</a></nav>
 </header>
@@ -137,7 +135,7 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
 <section class="in row" id="about">
 <h2>About</h2>
 <div>
-<p class="lead">I'm Frank Feroleto, an organic grower with over 15 years of experience growing vegetables and cut flowers. I run Feroleto Garden Co., tending private gardens throughout Fairfield County, and grow at Wakeman Town Farm in Westport.</p>
+<p>I'm Frank Feroleto, an organic grower with over 15 years of experience growing vegetables and cut flowers. I run Feroleto Garden Co., tending private gardens throughout Fairfield County, and grow at Wakeman Town Farm in Westport.</p>
 <a class="pill" href="catalog/index.html">2027 garden catalog</a>
 </div>
 </section>
@@ -175,7 +173,7 @@ dialog .shut { position: absolute; top: 6px; right: 6px; }
 <div class="in row">
 <h2>2027 garden catalog</h2>
 <div>
-<p class="lead">The vegetables, herbs, fruit and flowers I'm growing this coming season. Choose what you'd like, and I'll plan your beds around it.</p>
+<p>The vegetables, herbs, fruit and flowers I'm growing this coming season. Choose what you'd like, and I'll plan your beds around it.</p>
 <a class="pill" href="catalog/index.html">Browse the catalog</a>
 </div>
 </div>
