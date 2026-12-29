@@ -14,18 +14,18 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231C2C46'/%3E%3Cpath d='M24 17h20v7H32v6h10v7H32v11h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2314213A'/%3E%3Cpath d='M24 17h20v7H32v6h10v7H32v11h-8z' fill='%23fff'/%3E%3C/svg%3E">
 <meta name="description" content="Frank Feroleto designs and tends organic vegetable and flower gardens in Fairfield County, Connecticut, and grows at Wakeman Town Farm in Westport.">
 <link rel="preload" href="fonts/libre-franklin-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* One photograph with Frank's name in its sky, then plain white pages in a single column. Phones and computers get the same page; larger screens only get larger type and pictures. */
 @font-face { font-family: "Libre Franklin"; font-weight: 400; font-display: swap; src: url("fonts/libre-franklin-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Libre Franklin"; font-weight: 600; font-display: swap; src: url("fonts/libre-franklin-latin-600-normal.woff2") format("woff2"); }
-:root { --ink: #1C2C46; --soft: #55647C; --sky: #E9F1FD; --rule: #7E8FA9; --edge: clamp(22px, 5vw, 76px); --gap: clamp(64px, 8.5vw, 120px); color-scheme: light; }
+:root { --ink: #14213A; --soft: #55647C; --sky: #E9F1FD; --rule: #7E8FA9; --edge: clamp(22px, 5vw, 76px); --gap: clamp(64px, 8.5vw, 120px); color-scheme: light; }
 * { box-sizing: border-box; min-width: 0; }
 html { background: #fff; scroll-padding-top: 28px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body { margin: 0; color: var(--ink); font: 400 18px/1.6 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
+body { margin: 0; color: var(--ink); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; font: 400 16px/1.55 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; }
 h1, h2, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 img { display: block; width: 100%; height: auto; }
@@ -33,8 +33,8 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 h1, h2 { font-weight: 600; letter-spacing: -0.021em; line-height: 1.12; }
-h2 { font-size: clamp(29px, 3.3vw, 44px); }
-.pill { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 13px 28px; border: 0; border-radius: 99px; background: var(--ink); color: #fff; font: 600 17px/1.2 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; text-decoration: none; cursor: pointer; }
+h2 { font-size: clamp(25px, 2.6vw, 34px); }
+.pill { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 11px 24px; border: 0; border-radius: 99px; background: var(--ink); color: #fff; font: 600 15px/1.2 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; text-decoration: none; cursor: pointer; }
 .pill:hover { background: #2E4568; }
 
 /* the photograph */
@@ -46,16 +46,16 @@ h1 { font-size: clamp(36px, 10.8vw, 46px); }
 nav { display: inline-flex; padding: 0 9px; border-radius: 99px; background: rgba(255, 255, 255, 0.6); font-weight: 600; font-size: clamp(14px, 3.9vw, 16.5px); }
 nav a { padding: 11px 7px; text-decoration: none; white-space: nowrap; }
 nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-.cap { padding: 11px var(--edge) 0; color: var(--soft); font-size: 15px; line-height: 1.45; text-align: right; }
+.cap { padding: 11px var(--edge) 0; color: var(--soft); font-size: 13.5px; line-height: 1.45; text-align: right; }
 .cap .wide { display: none; }
 
 /* the plain pages */
 .in { padding-inline: max(var(--edge), calc((100% - 760px) / 2)); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: var(--gap); }
 .row > img { order: -1; width: calc(100% + var(--edge) * 2); max-width: none; margin: 0 calc(var(--edge) * -1) 12px; aspect-ratio: 5 / 4; object-fit: cover; }
-.lead { text-wrap: pretty; font-size: clamp(22px, 2.35vw, 30px); line-height: 1.42; letter-spacing: -0.008em; }
-.lead + .pill { margin-top: 30px; }
-.row p { max-width: 35em; } .row .lead { max-width: 24em; }
+.lead { text-wrap: pretty; font-size: clamp(19px, 1.75vw, 24px); line-height: 1.45; letter-spacing: -0.006em; }
+.lead + .pill { margin-top: 24px; }
+.row p { max-width: 38em; } .row .lead { max-width: 29em; }
 .words h2 + p { margin-top: 14px; }
 .words p + p { margin-top: 16px; }
 .list { margin-top: 26px; }
@@ -73,7 +73,7 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .reach a { display: inline-block; padding: 7px 0; }
 form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 14px; }
 label { display: block; font-weight: 600; }
-input, textarea { display: block; width: 100%; min-height: 52px; margin-top: 6px; padding: 12px 15px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; color: inherit; font: 400 18px/1.45 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; -webkit-appearance: none; appearance: none; }
+input, textarea { display: block; width: 100%; min-height: 48px; margin-top: 6px; padding: 11px 14px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; color: inherit; font: 400 16px/1.45 "Libre Franklin", "Helvetica Neue", Arial, sans-serif; -webkit-appearance: none; appearance: none; }
 textarea { min-height: 150px; resize: vertical; }
 input:focus-visible, textarea:focus-visible { outline-offset: 0; border-color: var(--ink); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
